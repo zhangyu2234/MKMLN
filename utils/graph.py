@@ -1,4 +1,8 @@
 """Feature graph construction helpers extracted from construct_graph.ipynb."""
+"""
+The original graph settings use cosine similarity, no self loops, undirected edges, and `k=45` for HUST, `k=30` for SEU, or `k=15` for QP. 
+These settings were determined through iterative tuning based on validation accuracy.
+"""
 
 from pathlib import Path
 
