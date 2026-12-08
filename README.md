@@ -96,6 +96,7 @@ and matching PyG wheel indexes. They target Windows/Linux x86-64.
 | `downstream/io.py`, `downstream/experiment.py`, `downstream/run.py` | Atomic IO, experiment orchestration, and downstream entry point |
 | `layer/encoder.py`, `layer/aug_graph.py` | Shared graph encoder and graph-augmentation helpers |
 | `utils/process.py`, `utils/sampler.py`, `utils/storage.py` | Shared feature transforms, neighborhood/path sampling, and storage |
+| `utils/graph.py` | Feature-based kNN graph construction with `knn_edge_index` |
 | `__init__.py` files | Python package initialization |
 
 ## 4. Prepare the data
