@@ -8,7 +8,7 @@ import torch.nn.functional as F
 from torch_geometric.data import Data
 
 
-def knn_edge_index(x, k=10, metric='cosine', include_self=False, make_undirected=True):
+def knn_edge_index(x, k=None, metric='cosine', include_self=False, make_undirected=True):
     """
     Build a sparse kNN graph for node features.
 
@@ -61,7 +61,7 @@ def knn_edge_index(x, k=10, metric='cosine', include_self=False, make_undirected
     return edge_index, edge_weight, score_matrix
 
 
-def build_tool_knn_graph(npz_path, data_name_map=None, k=10, metric='cosine', make_undirected=True, tool_name=None):
+def build_tool_knn_graph(npz_path, data_name_map=None, k=None, metric='cosine', make_undirected=True, tool_name=None):
     data_np = np.load(npz_path, allow_pickle=True)
     x = data_np['x'].astype(np.float32)
     y = data_np['y'].astype(np.int64)
