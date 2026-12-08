@@ -125,7 +125,7 @@ The **current notebook defaults** are:
 | `process_qp.ipynb` | 5,120 Hz | 1,024 | 5-8 | 6 | `[N, 4, 32]` |
 
 ### 4.2 Create the graph dictionary and save it
-
+Use `knn_edge_index` from [`utils/graph.py`](utils/graph.py) to construct the edges.
 The training input is a **Python dictionary**, saved as `all_dat_dict.pkl`. Each key
 is a domain name and each value is a PyG `Data` object containing that domain's
 features, labels, and graph edges. If these graph objects already exist, collect them
